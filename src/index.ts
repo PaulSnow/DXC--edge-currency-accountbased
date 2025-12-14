@@ -25,6 +25,7 @@ import { suitestnet } from './sui/suitestnetInfo'
 import { tezos } from './tezos/tezosInfo'
 import { ton } from './ton/tonInfo'
 import { tron } from './tron/tronInfo'
+import { hush } from './hush/hushInfo'
 import { zano } from './zano/zanoInfo'
 import { zcash } from './zcash/zcashInfo'
 
@@ -40,6 +41,7 @@ const plugins = {
   calibration,
   fio,
   hedera,
+  hush,
   liberland,
   liberlandtestnet,
   piratechain,
